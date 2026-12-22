@@ -10,13 +10,13 @@ const Navbar = ()=>{
     useGSAP(()=>{
         const navTween = gsap.timeline({
             scrollTrigger:{
-                trigger:'nav',
+                trigger:'.site-nav',
                 start:'bottom top',
             }
         })
 
         navTween.fromTo(
-            'nav',
+            '.site-nav',
             {backgroundColor:'transparent'},
             {
                 backgroundColor:'#00000050',
@@ -28,7 +28,7 @@ const Navbar = ()=>{
     })
 
     return (
-        <nav>
+        <nav className="site-nav">
             <div>
                 <a href="#home" className="flex items-center gap-2">
                     <img src="/images/logo.png" alt="logo" />
