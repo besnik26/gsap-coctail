@@ -34,7 +34,7 @@ const Art = () => {
 		 <ul className="space-y-4 will-fade">
 			{goodLists.map((feature, index) => (
 			 <li key={index} className="flex items-center gap-2">
-				<img src="/images/check.png" alt="check" />
+				<img src="/images/check.png" alt="check" loading="lazy" decoding="async" />
 				<p>{feature}</p>
 			 </li>
 			))}
@@ -45,13 +45,15 @@ const Art = () => {
 				src="/images/under-img.jpg"
 				alt="cocktail"
 				className="abs-center masked-img size-full object-contain"
+				loading="lazy"
+				decoding="async"
 			/>
 		 </div>
 		 
 		 <ul className="space-y-4 will-fade">
 			{featureLists.map((feature, index) => (
 			 <li key={index} className="flex items-center justify-start gap-2">
-				<img src="/images/check.png" alt="check" />
+				<img src="/images/check.png" alt="check" loading="lazy" decoding="async" />
 				<p className="md:w-fit w-60">{feature}</p>
 			 </li>
 			))}

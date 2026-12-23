@@ -1,6 +1,6 @@
 import { openingHours, socials } from '../../constants'
 import { useGSAP } from '@gsap/react'
-import { SplitText} from 'gsap/all';
+import { SplitText } from 'gsap/SplitText';
 import gsap from 'gsap';
 
 
@@ -33,8 +33,8 @@ const Contact = ()=>{
 
     return(
         <footer id="contact">
-            <img src="/images/footer-right-leaf.png" alt="leaf-right" id="f-right-leaf" />
-            <img src="/images/footer-left-leaf.png" alt="leaf-left" id="f-left-leaf" />
+            <img src="/images/footer-right-leaf.png" alt="leaf-right" id="f-right-leaf" loading="lazy" decoding="async" />
+            <img src="/images/footer-left-leaf.png" alt="leaf-left" id="f-left-leaf" loading="lazy" decoding="async" />
             
             <div className="content">
                 <h2>Where to Find Us</h2>
@@ -71,7 +71,7 @@ const Contact = ()=>{
                         rel="noopener noreferrer"
                         aria-label={social.name}
                     >
-                        <img src={social.icon} alt={social.name}/>
+                        <img src={social.icon} alt={social.name} loading="lazy" decoding="async" />
                     </a>
                     ))}
                 </div>
