@@ -13,7 +13,7 @@ const Art = () => {
 	 scrollTrigger: {
 		trigger: '#art',
 		start,
-		end: 'bottom center',
+		end: '+=160%',
 		scrub: 1.5,
 		pin: true
 	 }
@@ -27,7 +27,7 @@ const Art = () => {
  
  return (
 	<section id="art">
-	 <div className="container mx-auto h-full pt-20">
+	 <div className="container mx-auto h-full pt-20 pb-20">
 		<h2 className="will-fade">The ART</h2>
 		
 		<div className="content">

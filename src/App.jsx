@@ -17,7 +17,7 @@ const App = ()=>{
     
 
     return (
-        <ReactLenis root>
+        <ReactLenis root options={{ anchors: true }}>
             <main>                
                 <Navbar/>
                 <Hero/>
